@@ -306,7 +306,7 @@ returns `EOF` on end-of-file or error.
 int main(void)
 {
     FILE *fp;
-    char name[1024];  // Big enough for any line this program will encounter
+    char name[512]; // Big enough for any name this program will encounter
     float length;
     int mass;
 

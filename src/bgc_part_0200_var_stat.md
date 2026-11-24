@@ -441,7 +441,7 @@ of the rightmost expression:
 ``` {.c}
 x = (1, 2, 3);
 
-printf("x is %d\n", x);  // Prints 3, because 3 is rightmost in the comma list
+printf("x is %d\n", x);  // Prints 3, because 3 is rightmost
 ```
 
 But even that's pretty contrived. One common place the comma operator is

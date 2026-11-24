@@ -548,7 +548,8 @@ some aligned reallocated space, you'll have to do it the hard way with
 Here's a non-standard `aligned_realloc()` function, if you need it:
 
 ``` {.c}
-void *aligned_realloc(void *ptr, size_t old_size, size_t alignment, size_t size)
+void *aligned_realloc(void *ptr, size_t old_size, size_t alignment,
+                                                               size_t size)
 {
     char *new_ptr = aligned_alloc(alignment, size);
 

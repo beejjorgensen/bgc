@@ -405,7 +405,10 @@ struct foo {
 
 int main(void)
 {
-    printf("%zu\n", sizeof(int) + sizeof(char) + sizeof(int) + sizeof(char));
+    printf("%zu\n", sizeof(int) +
+                    sizeof(char) +
+                    sizeof(int) +
+                    sizeof(char));
     printf("%zu\n", sizeof(struct foo));
 }
 ```

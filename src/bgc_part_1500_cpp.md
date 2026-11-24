@@ -764,8 +764,8 @@ Let's put it together into some code:
 #include <stdio.h>
 #include <math.h>  // For sqrt()
 
-#define QUADP(a, b, c) ((-(b) + sqrt((b) * (b) - 4 * (a) * (c))) / (2 * (a)))
-#define QUADM(a, b, c) ((-(b) - sqrt((b) * (b) - 4 * (a) * (c))) / (2 * (a)))
+#define QUADP(a, b, c) ((-(b) + sqrt((b)*(b) - 4 * (a) * (c))) / (2 * (a)))
+#define QUADM(a, b, c) ((-(b) - sqrt((b)*(b) - 4 * (a) * (c))) / (2 * (a)))
 #define QUAD(a, b, c) QUADP(a, b, c), QUADM(a, b, c)
 
 int main(void)
