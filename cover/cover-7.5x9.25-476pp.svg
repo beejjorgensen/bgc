@@ -4,14 +4,14 @@
 <svg
    version="1.1"
    id="svg1"
-   width="1566.6667"
-   height="912"
-   viewBox="0 0 1566.6667 912"
+   width="16.319445in"
+   height="9.5in"
+   viewBox="0 0 1566.6666 912"
    sodipodi:docname="cover-7.5x9.25-476pp.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   inkscape:export-filename="c_cover.pdf"
-   inkscape:export-xdpi="62.747231"
-   inkscape:export-ydpi="62.747231"
+   inkscape:export-filename="c_cover.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -67,21 +67,22 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showguides="true"
-     inkscape:zoom="0.44956142"
-     inkscape:cx="900.87802"
-     inkscape:cy="627.27803"
+     inkscape:zoom="0.63577586"
+     inkscape:cx="821.04407"
+     inkscape:cy="385.35593"
      inkscape:window-width="1920"
      inkscape:window-height="1023"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer8">
+     inkscape:current-layer="layer8"
+     inkscape:document-units="in">
     <inkscape:page
        x="0"
        y="0"
        inkscape:label="1"
        id="page1"
-       width="1566.6667"
+       width="1566.6665"
        height="912"
        margin="0"
        bleed="0" />
@@ -149,6 +150,11 @@
        position="67.191528,787.54574"
        orientation="1,0"
        id="guide101"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="181.28779,215.76587"
+       orientation="0,-1"
+       id="guide1"
        inkscape:locked="false" />
   </sodipodi:namedview>
   <g
@@ -405,7 +411,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.3258px;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:1.51181">Beej's Guide to THE</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:260.217px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-10.4551px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:3.612;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.615122"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:260.217px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-10.4551px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:3.612;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:0.615122"
        x="1124.7198"
        y="361.94897"
        id="text44"><tspan
@@ -413,7 +419,7 @@
          id="tspan44"
          x="1124.7198"
          y="361.94897"
-         style="stroke:#000000;stroke-width:3.612;stroke-dasharray:none;stroke-opacity:0.615122">C</tspan></text>
+         style="stroke:none;stroke-width:3.612;stroke-dasharray:none;stroke-opacity:0.615122">C</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:57.7823px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-2.3216px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:1.51181;stroke-linecap:round"
@@ -448,45 +454,74 @@
      sodipodi:insensitive="true">
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:30.1065px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-1.20963px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
-       x="62.921692"
-       y="-770.87958"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.8187px;line-height:1.1;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:end;letter-spacing:-0.87664px;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
+       x="168.55458"
+       y="-786.36072"
        id="text53"
        transform="rotate(90)"><tspan
          sodipodi:role="line"
          id="tspan53"
-         x="62.921692"
-         y="-770.87958"
-         style="stroke:none;stroke-width:1.51181">Beej's GUide to the</tspan></text>
+         x="168.55458"
+         y="-786.36072"
+         style="line-height:1.1;stroke:none;stroke-width:1.51181">Beej's GUide</tspan><tspan
+         sodipodi:role="line"
+         x="167.67795"
+         y="-762.36017"
+         style="line-height:1.1;stroke:none;stroke-width:1.51181"
+         id="tspan1">to the</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:39.4689px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-1.5858px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
-       x="412.38168"
+       x="248.38168"
        y="-767.02631"
        id="text94"
        transform="rotate(90)"><tspan
          sodipodi:role="line"
          id="tspan94"
-         x="412.38168"
+         x="248.38168"
          y="-767.02631"
          style="line-height:0.4;stroke:none;stroke-width:1.51181">PROGRAMMING LANGUAGE</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:39.4689px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-1.5858px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
-       x="355.31512"
+       x="191.25948"
        y="-755.52435"
        id="text96"
        transform="rotate(90)"><tspan
          sodipodi:role="line"
          id="tspan96"
-         x="355.31512"
+         x="191.25948"
          y="-755.52435"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:66.6667px;line-height:0.4;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke:none;stroke-width:1.51181">C</tspan></text>
+    <g
+       id="g45"
+       transform="matrix(3.7795274,0,0,3.7795274,-812.39865,32.543391)"
+       style="display:inline">
+      <rect
+         style="fill:#0000aa;fill-opacity:1;stroke:#ffffff;stroke-width:0.4;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         id="rect45"
+         width="7.4835467"
+         height="8.0448132"
+         x="418.51285"
+         y="210.40715" />
+      <text
+         xml:space="preserve"
+         style="font-size:7.1216px;line-height:0.4;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';font-variant-ligatures:none;text-align:start;letter-spacing:-0.286134px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#0058ff;fill-opacity:1;stroke-width:0.4;stroke-linecap:round;stroke-dasharray:0.4, 1.2"
+         x="418.69382"
+         y="217.54526"
+         id="text45-2"><tspan
+           sodipodi:role="line"
+           id="tspan45"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.1216px;font-family:'Pet Me 64';-inkscape-font-specification:'Pet Me 64, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#0058ff;fill-opacity:1;stroke-width:0.4"
+           x="418.69382"
+           y="217.54526">B</tspan></text>
+    </g>
   </g>
   <g
      inkscape:groupmode="layer"
      id="layer8"
-     inkscape:label="Compy">
+     inkscape:label="Compy"
+     sodipodi:insensitive="true">
     <rect
        style="display:inline;fill:#feaf01;fill-opacity:1;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
        id="rect43"
@@ -496,7 +531,7 @@
        y="500.45282" />
     <g
        id="g11"
-       transform="matrix(0.85991751,0,0,0.85991751,922.4773,566.16905)"
+       transform="matrix(0.85991751,0,0,0.85991751,1087.6298,-188.81397)"
        style="stroke-width:1.1629">
       <path
          style="fill:#2b2a25;stroke-width:1.1629"
@@ -542,7 +577,7 @@
     </g>
     <g
        id="g261"
-       transform="matrix(1.6479688,0,0,1.6479688,1347.1589,692.79459)"
+       transform="matrix(1.6479688,0,0,1.6479688,1265.0148,674.99947)"
        style="stroke-width:0.606809">
       <g
          id="g3"
@@ -605,7 +640,8 @@
      inkscape:groupmode="layer"
      id="layer9"
      inkscape:label="Back"
-     sodipodi:insensitive="true">
+     sodipodi:insensitive="true"
+     style="display:inline">
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:66.6667px;line-height:0;font-family:'Lazenby Computer';-inkscape-font-specification:'Lazenby Computer, Normal';font-variant-ligatures:none;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-0.75px;writing-mode:lr-tb;direction:ltr;white-space:pre;inline-size:609.898;display:inline;fill:#ffffff;fill-opacity:0.170966;stroke:none;stroke-width:1.51181;stroke-linecap:round;stroke-opacity:1"
