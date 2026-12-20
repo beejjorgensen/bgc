@@ -304,7 +304,7 @@ chapter](#chapter-atomics).
 
 [i[Storage-Class Specifiers]<]
 
-Storage-class specifiers are similar to type quantifiers. They give the
+Storage-class specifiers are similar to type qualifiers. They give the
 compiler more information about the type of a variable.
 
 ### `auto`
