@@ -176,7 +176,7 @@ string. It's a pointer to a pointer to a `char`, which sounds scary, but
 isn't once you wrap your head around it.
 
 Let's do an example where we feed in a deliberately bad number, and
-we'll see how `strtol()` lets us know where the first invalid digit is.
+we'll see how `strtoul()` lets us know where the first invalid digit is.
 
 ``` {.c .numberLines}
 #include <stdio.h>
