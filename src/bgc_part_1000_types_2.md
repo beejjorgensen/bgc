@@ -580,7 +580,7 @@ When you write down a constant number, like `1234`, it has a type. But
 what type is it? Let's look at how C decides what type the constant
 is, and how to force it to choose a specific type.
 
-### Hexadecimal and Octal
+### Hexadecimal, Binary, and Octal
 
 In addition to good ol' decimal like Grandma used to bake, C also
 supports constants of different bases.
@@ -598,9 +598,28 @@ printf("%x", a);  // Print a hex number, "1a2b"
 
 [i[`0x` hexadecimal]>]
 
+[i[`0b` binary]<]
+
+You can depict a binary number with the `0b` prefix, introduced in C23,
+though commonly available an extension before that.
+
+``` {.c}
+int x = 0b101010;    // Binary 101010
+
+printf("%d\n", x);   // Prints 42 decimal
+printf("%b\n", x);   // Prints 101010 binary
+```
+
+[i[`0b` binary]>]
 
 [i[`0` octal]<]
-If you lead a number with a `0`, it is read as an octal number:
+Finally, if you lead a number with a `0`, it is read as an octal
+number[^8638]:
+
+[^8638]: I recognize that maybe you haven't commonly heard of or used
+    base-8 numbering systems in the past, where digits take the values
+    0–7. They aren't used much, but if you're a Unix fan, you might have
+    run something like `chmod 755` in the past—that's 755 in octal!
 
 ``` {.c}
 int a = 012;
@@ -619,29 +638,6 @@ int z = 01111;  // Decimal 585 (Octal 1111)
 ```
 
 [i[`0` octal]>]
-
-#### A Note on Binary
-
-[i[`0b` binary]<]
-
-An unofficial extension^[It's really surprising to me that C doesn't
-have this in the spec yet. In the C99 Rationale document, they write, "A
-proposal to add binary constants was rejected due to lack of precedent
-and insufficient utility." Which seems kind of silly in light of some of
-the other features they kitchen-sinked in there! I'll bet one of the
-next releases has it.] in many C compilers allows you to represent a
-binary number with a `0b` prefix:
-
-``` {.c}
-int x = 0b101010;    // Binary 101010
-
-printf("%d\n", x);   // Prints 42 decimal
-```
-
-There's no `printf()` format specifier for printing a binary number. You
-have to do it a character at a time with bitwise operators.
-
-[i[`0b` binary]>]
 
 ### Integer Constants
 
