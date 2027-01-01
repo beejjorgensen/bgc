@@ -246,12 +246,10 @@ has wider ranges.
 There is no `long long long` type. You can't just keep adding `long`s
 like that. Don't be silly.
 
-> Two's complement fans might have noticed something funny about those
-> numbers. Why does, for example, the `signed char` stop at -127 instead
-> of -128? Remember: these are only the minimums required by the spec.
-> Some number representations (like [flw[sign and
+> Before C23, there were limits like -127 instead of -128. This was to
+> allow for outdated number representations (like [flw[sign and
 > magnitude|Signed_number_representations#Signed_magnitude_representation]])
-> top off at ±127.
+> that bottomed-out at -127. Sorry, sign and magnitude!
 
 Let's run the same table on my 64-bit, two's complement system and see
 what comes out:
