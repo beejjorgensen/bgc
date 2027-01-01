@@ -59,13 +59,13 @@ slashes and dots, like this:
 
 ``` {.c}
 #include "mydir/myheader.h"
-#include "../someheader.py"
+#include "../someheader.h"
 ```
 
 Don't use a backslash (`\`) for your path separators in your `#include`!
 It's undefined behavior! Use forward slash (`/`) only, even on Windows.
 
-In summary, used angle brackets (`<` and `>`) for the system includes,
+In summary, use angle brackets (`<` and `>`) for the system includes,
 and use double quotes (`"`) for your personal includes.
 
 [i[`#include` directive-->local files]>]
@@ -569,7 +569,7 @@ major releases of the C Language Spec:
 |Release|ISO/IEC version|`__STDC_VERSION__`|
 |-|-|-|
 |C89|ISO/IEC 9899:1990|undefined|
-|**C89**|ISO/IEC 9899:1990/Amd.1:1995|`199409L`|
+|**C95**|ISO/IEC 9899:1990/Amd.1:1995|`199409L`|
 |**C99**|ISO/IEC 9899:1999|`199901L`|
 |**C11**|ISO/IEC 9899:2011/Amd.1:2012|`201112L`|
 
@@ -579,7 +579,7 @@ Also note that the plan is that the version numbers will strictly
 increase, so you could always check for, say, "at least C99" with:
 
 ``` {.c}
-#if __STDC_VERSION__ >= 1999901L
+#if __STDC_VERSION__ >= 199901L
 ```
 
 [i[Language versions]>]
@@ -858,7 +858,7 @@ printf("%s\n", "3.14159");
 ```
 
 Let's see if we can use this to greater effect so that we can pass any
-`int` variable name into a macro, and have it print out it's name and
+`int` variable name into a macro, and have it print out its name and
 value.
 
 ``` {.c .numberLines}
@@ -1170,7 +1170,7 @@ attempt to find the file.
 before the compiler sees them. This means you can use it in all kinds of
 places:
 
-```
+``` {.c}
 return
 #embed "somevalue.dat"
 ;
@@ -1178,7 +1178,7 @@ return
 
 or
 
-```
+``` {.c}
 int x =
 #embed "xvalue.dat"
 ;
