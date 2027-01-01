@@ -1,7 +1,7 @@
 TITLE="Beej's Guide to C Programming"
 SUBTITLE=""
 AUTHOR='Brian “Beej Jorgensen” Hall'
-VERSION_DATE="v1.1.2, Copyright © December 23, 2026"
+VERSION_DATE="v1.2.0, Copyright © January 1, 2027"
 
 GUIDE_ID=bgc
 BGBSPD_BUILD_DIR?=../../bgbspd
