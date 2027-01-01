@@ -49,10 +49,6 @@ Pass 2: bgclr_part_0150
 ## Standard Library (existing functions)
 
 * add %b binary conversion specifier to printf() function family,
-  prepending non-zero values with 0b, similar to how %x works.
-  Implementations that previously didn't use %B as their own extension
-  are encouraged to implement and prepend non-zero values with 0B,
-  similar to how %X works.[12]
 
 * add %b binary conversion specifier to scanf() function family.[12]
 
@@ -85,7 +81,6 @@ BOOKMARK
 
 ## Types
 
-* add nullptr_t type.[21]
 * add _BitInt(N) and unsigned _BitInt(N) types for bit-precise integers.
   Add BITINT_MAXWIDTH macro for maximum bit width.[22][23] Add
   ckd_add(), ckd_sub(), ckd_mul() macros for checked integer
@@ -99,7 +94,6 @@ BOOKMARK
 
 ## Constants
 
-* add nullptr constant for nullptr_t type.[21]
 * add wb and uwb integer literal suffixes for _BitInt(N) and unsigned
   _BitInt(N) types,[28] such as 6uwb yields an unsigned _BitInt(3), and
   -6wb yields a signed _BitInt(4) which has three value bits and one
@@ -121,7 +115,6 @@ BOOKMARK
   _Alignof, _Bool, _Static_assert, _Thread_local.[34]
 * add _BitInt keyword (see "types" group)
 * add typeof and typeof_unqual keywords (see "types" group)
-* add nullptr keyword (see "constants" group)
 * add constexpr keyword (see "other" group)
 * add _Decimal32, _Decimal64, _Decimal128 keywords for (optional)
   decimal floating-point arithmetic (see "other" group)
