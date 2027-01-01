@@ -444,7 +444,52 @@ pointer hasn't yet been initialized.
 
 (Of course, like other variables, the pointer points to garbage unless
 you explicitly assign it to point to an address or `NULL`.)
+
+`NULL` tests equivalent to `0` (so it's falsey). Some devs like to get
+clever and use `0` instead of `NULL`. Don't do this. It can sometimes
+cause problems that are too much trouble to get into in this section. If
+it's a pointer type, use `NULL` (or `nullptr`, below, if you can). If
+it's an integer type, use `0`.
+
 [i[`NULL` pointer]>]
+
+## The `nullptr` Keyword
+
+[i[`nullptr` keyword]<]
+
+C23 introduced the `nullptr` keyword, which you should generally use
+instead of `NULL` when able for *exclusive benefits*. If you're on an
+older codebase that's not built with C23 or you're writing a header file
+used by older compilers, use `NULL`. And `NULL` is still defined in C23
+so you can keep using it if you're a fist-shaking gray-haired die-hard.
+
+What does it buy you? Well, it's its own type, `nullptr_t`, which keeps
+you from doing *interesting things* (like `int n = NULL`). And different
+compilers are free to have different definitions of `NULL`, and that led
+to some potential ambiguity fun[^182f].
+
+[^182f]: Most notably with [variadic functions](#variadic-functions) and
+    [`_Generic`](#type-generics).
+
+In order to avoid that ambiguity, you can use `nullptr` anywhere you'd
+sensibly use `NULL`.
+
+Since it's a keyword, you can't just do an `#ifdef` test at compile-time
+to see if it's available. But since it's a C23 feature, you can test for
+that:
+
+``` {.c}
+#if !defined(__STDC_VERSION__) || __STDC_VERSION__ < 202311L
+    // Define `nullptr` if we're pre-C23
+    #include <stddef.h>
+    #define nullptr NULL
+#endif
+```
+
+If you do that, you'll lose the advantages of `nullptr` versus `NULL`,
+but at least your code will be version-agnostic.
+
+[i[`nullptr` keyword]>]
 
 ## A Note on Declaring Pointers
 

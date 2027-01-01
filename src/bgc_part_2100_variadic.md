@@ -3,7 +3,7 @@
 # vim: ts=4:sw=4:nosi:et:tw=72
 -->
 
-# Variadic Functions
+# Variadic Functions {#variadic-functions}
 
 [i[Variadic functions]<]
 
